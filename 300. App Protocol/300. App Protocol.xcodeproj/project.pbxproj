@@ -8,11 +8,39 @@
 
 /* Begin PBXBuildFile section */
 		DE6CA84230E61FE9000B138D /* AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CA84130E61FE9000B138D /* AppRootView.swift */; };
+		DE6CA84830E6235B000B138D /* SceneRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CA84730E6235B000B138D /* SceneRootView.swift */; };
+		DE6CA84A30E623B7000B138D /* CounterWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CA84930E623B7000B138D /* CounterWindowView.swift */; };
+		DE6CA84C30E623FE000B138D /* EntryPointView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CA84B30E623FE000B138D /* EntryPointView.swift */; };
+		DE6CA84E30E62463000B138D /* ViewLifeCycleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CA84D30E62463000B138D /* ViewLifeCycleView.swift */; };
+		DE6CA85030E624BE000B138D /* OnAppearView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CA84F30E624BE000B138D /* OnAppearView.swift */; };
+		DE6CA85230E62536000B138D /* OnDisappearView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CA85130E62536000B138D /* OnDisappearView.swift */; };
+		DE6CA85430E62584000B138D /* OnChangeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CA85330E62584000B138D /* OnChangeView.swift */; };
+		DE6CA85630E625D3000B138D /* TaskModifierView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CA85530E625D3000B138D /* TaskModifierView.swift */; };
+		DE6CA85830E62610000B138D /* TaskIDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CA85730E62610000B138D /* TaskIDView.swift */; };
+		DE6CA85A30E62659000B138D /* EnvironmentBehaviourView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CA85930E62659000B138D /* EnvironmentBehaviourView.swift */; };
+		DE6CA85C30E626B0000B138D /* ScreenPhaseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CA85B30E626B0000B138D /* ScreenPhaseView.swift */; };
+		DE6CA85E30E62709000B138D /* ForegroundBackgroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CA85D30E62709000B138D /* ForegroundBackgroundView.swift */; };
+		DE6CA86030E6274C000B138D /* MultipleWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CA85F30E6274C000B138D /* MultipleWindowView.swift */; };
+		DE6CA86230E627A1000B138D /* StateRestorationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CA86130E627A1000B138D /* StateRestorationView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		DE6CA83330E61FBD000B138D /* 300. App Protocol.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "300. App Protocol.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		DE6CA84130E61FE9000B138D /* AppRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRootView.swift; sourceTree = "<group>"; };
+		DE6CA84730E6235B000B138D /* SceneRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneRootView.swift; sourceTree = "<group>"; };
+		DE6CA84930E623B7000B138D /* CounterWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CounterWindowView.swift; sourceTree = "<group>"; };
+		DE6CA84B30E623FE000B138D /* EntryPointView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryPointView.swift; sourceTree = "<group>"; };
+		DE6CA84D30E62463000B138D /* ViewLifeCycleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewLifeCycleView.swift; sourceTree = "<group>"; };
+		DE6CA84F30E624BE000B138D /* OnAppearView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnAppearView.swift; sourceTree = "<group>"; };
+		DE6CA85130E62536000B138D /* OnDisappearView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnDisappearView.swift; sourceTree = "<group>"; };
+		DE6CA85330E62584000B138D /* OnChangeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnChangeView.swift; sourceTree = "<group>"; };
+		DE6CA85530E625D3000B138D /* TaskModifierView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskModifierView.swift; sourceTree = "<group>"; };
+		DE6CA85730E62610000B138D /* TaskIDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskIDView.swift; sourceTree = "<group>"; };
+		DE6CA85930E62659000B138D /* EnvironmentBehaviourView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnvironmentBehaviourView.swift; sourceTree = "<group>"; };
+		DE6CA85B30E626B0000B138D /* ScreenPhaseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenPhaseView.swift; sourceTree = "<group>"; };
+		DE6CA85D30E62709000B138D /* ForegroundBackgroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForegroundBackgroundView.swift; sourceTree = "<group>"; };
+		DE6CA85F30E6274C000B138D /* MultipleWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultipleWindowView.swift; sourceTree = "<group>"; };
+		DE6CA86130E627A1000B138D /* StateRestorationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StateRestorationView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -38,6 +66,20 @@
 			isa = PBXGroup;
 			children = (
 				DE6CA84130E61FE9000B138D /* AppRootView.swift */,
+				DE6CA84730E6235B000B138D /* SceneRootView.swift */,
+				DE6CA84930E623B7000B138D /* CounterWindowView.swift */,
+				DE6CA84B30E623FE000B138D /* EntryPointView.swift */,
+				DE6CA84D30E62463000B138D /* ViewLifeCycleView.swift */,
+				DE6CA84F30E624BE000B138D /* OnAppearView.swift */,
+				DE6CA85130E62536000B138D /* OnDisappearView.swift */,
+				DE6CA85330E62584000B138D /* OnChangeView.swift */,
+				DE6CA85530E625D3000B138D /* TaskModifierView.swift */,
+				DE6CA85730E62610000B138D /* TaskIDView.swift */,
+				DE6CA85930E62659000B138D /* EnvironmentBehaviourView.swift */,
+				DE6CA85B30E626B0000B138D /* ScreenPhaseView.swift */,
+				DE6CA85D30E62709000B138D /* ForegroundBackgroundView.swift */,
+				DE6CA85F30E6274C000B138D /* MultipleWindowView.swift */,
+				DE6CA86130E627A1000B138D /* StateRestorationView.swift */,
 				DE6CA83530E61FBD000B138D /* 300. App Protocol */,
 				DE6CA83430E61FBD000B138D /* Products */,
 			);
@@ -125,7 +167,21 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DE6CA86030E6274C000B138D /* MultipleWindowView.swift in Sources */,
+				DE6CA84E30E62463000B138D /* ViewLifeCycleView.swift in Sources */,
+				DE6CA85430E62584000B138D /* OnChangeView.swift in Sources */,
+				DE6CA85230E62536000B138D /* OnDisappearView.swift in Sources */,
+				DE6CA85830E62610000B138D /* TaskIDView.swift in Sources */,
 				DE6CA84230E61FE9000B138D /* AppRootView.swift in Sources */,
+				DE6CA84C30E623FE000B138D /* EntryPointView.swift in Sources */,
+				DE6CA85A30E62659000B138D /* EnvironmentBehaviourView.swift in Sources */,
+				DE6CA85E30E62709000B138D /* ForegroundBackgroundView.swift in Sources */,
+				DE6CA84A30E623B7000B138D /* CounterWindowView.swift in Sources */,
+				DE6CA85630E625D3000B138D /* TaskModifierView.swift in Sources */,
+				DE6CA86230E627A1000B138D /* StateRestorationView.swift in Sources */,
+				DE6CA85C30E626B0000B138D /* ScreenPhaseView.swift in Sources */,
+				DE6CA84830E6235B000B138D /* SceneRootView.swift in Sources */,
+				DE6CA85030E624BE000B138D /* OnAppearView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -12,6 +12,20 @@ struct _00__App_ProtocolApp: App {
     var body: some Scene {
         WindowGroup {
           AppRootView().environment(AppSettings())
+          SceneRootView()
+          CounterWindowView()
+          EntryPointView()
+          //ViewLifeCycleView()
+          OnAppearView()
+          OnDisappearView()
+          OnChangeView()
+          TaskModifierView()
+          TaskIDView()
+          EnvironmentBehaviourView()
+          ScenePhaseView()
+          ForegroundBackgroundView()
+          MultipleWindowsView()
+          StateRestorationView()
         }
     }
 }
